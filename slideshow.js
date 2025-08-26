@@ -125,12 +125,4 @@ function updatePagination() {
     dots.forEach((dot, index) => {
         dot.classList.toggle("active", index === realIndex);
     });
-
-    dots.forEach((dot, index) => {
-        dot.addEventListener("click", () => {
-            if (!canControl) return;
-            const step = index - realIndex;
-            callNewIndex(step);
-        });
-    });
 }
